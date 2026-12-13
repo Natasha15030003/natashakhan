@@ -3,109 +3,292 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Natasha Khan | Academic Profile</title>
-<meta name="description" content="Academic profile of Natasha Khan.">
+<title>Natasha Khan | Software Engineer</title>
+<meta name="description" content="Natasha Khan is a software engineer in Munich working on enterprise platforms and backend systems.">
 <style>
-:root { color-scheme: light; --paper:#f8f6f0; --ink:#192d2b; --muted:#465955; --accent:#17645a; --line:#cbd5ca; --panel:#e5eee5; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
-a { color:var(--accent); text-underline-offset:.24em; }
-a:focus-visible { outline:2px solid currentColor; outline-offset:5px; }
-.wrap { width:min(68rem, 90%); margin-inline:auto; }
-header { border-bottom:1px solid var(--line); }
-nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem 2rem; padding-block:1.15rem; }
-nav a { font-weight:650; }
-nav ul { display:flex; flex-wrap:wrap; gap:.35rem 1.3rem; padding:0; margin:0; list-style:none; }
-h1,h2 { font-family:Georgia,serif; font-weight:400; line-height:1.05; margin:0; }
-h1 { font-size:clamp(3.2rem,8vw,6.6rem); letter-spacing:-.06em; }
-h2 { font-size:clamp(2rem,5vw,3rem); letter-spacing:-.035em; }
-h3 { margin:.3rem 0; line-height:1.3; }
-p { margin:.5rem 0; }
-section { padding-block:clamp(2rem,6vw,4rem); border-bottom:1px solid var(--line); }
-.hero { display:grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 24%); align-items:center; gap:2.5rem; }
-.role,.meta { color:var(--muted); font-size:.94rem; }
-.lead { font-size:1.26rem; margin-top:1.1rem; }
-.bio { max-width:60ch; }
-.portrait { display:grid; place-items:center; width:100%; aspect-ratio:4/5; margin:0; border-radius:48% 48% .4rem .4rem; overflow:hidden; background:var(--panel); color:var(--accent); font:3.5rem Georgia,serif; }
-.portrait img { width:100%; height:100%; object-fit:cover; }
-.links { display:flex; gap:1.25rem; flex-wrap:wrap; margin-top:1.3rem; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:1rem; margin-top:1.4rem; }
-.card { border:1px solid var(--line); padding:1.2rem; border-radius:.5rem; background:#fffdf8; }
-.rows { list-style:none; padding:0; margin:1.3rem 0 0; }
-.rows li { display:grid; grid-template-columns:minmax(8rem, 23%) 1fr; gap:.8rem; padding-block:1rem; border-top:1px solid var(--line); }
-.rows p,.rows h3 { margin:0; }
-footer { padding-block:1.5rem; color:var(--muted); }
-@media (max-width:38rem) { .hero { grid-template-columns:1fr; gap:1.4rem; } .portrait { width:min(9rem,100%); } .rows li { grid-template-columns:1fr; gap:.25rem; } }
+:root {
+  color-scheme: light;
+  --canvas: #f7f6fb;
+  --surface: #fff;
+  --ink: #1d1930;
+  --muted: #565066;
+  --line: #ded9e9;
+  --violet: #5030a0;
+  --lilac: #e2d5ff;
+  --dark: #17112b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+a { color: inherit; text-underline-offset: .25em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.wrap { width: min(72rem, calc(100% - 3rem)); margin-inline: auto; }
+header { background: var(--dark); color: #fff; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding-block: 1rem;
+}
+nav a { font-size: .9rem; font-weight: 650; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .brand { display: inline-flex; align-items: center; gap: .65rem; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: .65rem;
+  background: var(--lilac);
+  color: var(--dark);
+  font-size: .7rem;
+  letter-spacing: .06em;
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.12; }
+h1 { font-size: clamp(2.85rem, 8vw, 6.35rem); letter-spacing: -.075em; }
+h2 { font-size: clamp(2rem, 4vw, 3.25rem); letter-spacing: -.055em; }
+h3 { font-size: 1.15rem; letter-spacing: -.025em; }
+section { padding-block: clamp(2.75rem, 7vw, 5rem); }
+main > .wrap > section + section { border-top: 1px solid var(--line); }
+.hero-band {
+  color: #fff;
+  border-top: 1px solid #392e4e;
+  background: radial-gradient(ellipse at 86% 30%, #39215f, transparent 53%), var(--dark);
+}
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 30%);
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 5rem);
+  min-height: 28rem;
+}
+.role, .meta {
+  font: 650 .82rem/1.5 ui-monospace, monospace;
+  color: var(--violet);
+}
+.hero .role { color: var(--lilac); margin-bottom: .9rem; }
+.lead {
+  margin-top: 1.1rem;
+  max-width: 39ch;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  font-weight: 650;
+  line-height: 1.35;
+}
+.bio { max-width: 58ch; margin-top: .9rem; color: #ded6ed; }
+.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .65rem 1rem;
+  border: 1px solid transparent;
+  border-radius: .65rem;
+  background: var(--lilac);
+  color: var(--dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { background: #f1e9ff; }
+.button.secondary { border-color: #9c87b9; background: transparent; color: #fff; }
+.button.secondary:hover { background: #34244b; }
+.hero-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 1px solid #846aa7;
+  border-radius: 2rem;
+  background: #211737;
+}
+.rows { margin: 1.65rem 0 0; padding: 0; list-style: none; }
+.timeline { padding-left: 1.8rem; }
+.timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(8rem, 20%) minmax(0, 1fr);
+  gap: .55rem 1.35rem;
+  padding: 1.15rem clamp(.85rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  background: var(--surface);
+}
+.timeline li + li { margin-top: .8rem; }
+.timeline li::before {
+  position: absolute;
+  top: 1.45rem;
+  left: -1.65rem;
+  width: .62rem;
+  height: .62rem;
+  border: 2px solid var(--violet);
+  border-radius: 50%;
+  background: var(--canvas);
+  content: "";
+}
+.timeline li:not(:last-child)::after {
+  position: absolute;
+  top: calc(1.45rem + .62rem + 4px);
+  bottom: -2.32rem;
+  left: calc(-1.65rem + .31rem + 1px);
+  width: 2px;
+  background: var(--line);
+  content: "";
+}
+.timeline li:first-child { border-color: #a68aca; background: #f1eafe; }
+.timeline li:first-child::before { background: var(--violet); }
+.timeline h3 + p, .education h3 + p, .card h3 + p { margin-top: .45rem; color: var(--muted); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin-top: 1.65rem;
+}
+.card {
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  background: var(--surface);
+}
+#work .card { border-top: .25rem solid #8254c9; }
+#work .card:nth-child(2) { border-top-color: #467f79; }
+#work .card:nth-child(3) { border-top-color: #ad527d; }
+.card .meta { margin-bottom: .6rem; }
+.education { grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.tags li {
+  padding: .18rem .55rem;
+  border: 1px solid #ded2f6;
+  border-radius: .4rem;
+  background: #f4edff;
+  color: #472b83;
+  font-size: .82rem;
+}
+#contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 1rem 2rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 1.2rem;
+  background: var(--dark);
+  color: #fff;
+}
+#contact p { margin-top: .45rem; color: var(--lilac); }
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0 1.5rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 44rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-photo { width: min(100%, 14rem); }
+  .timeline li { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
 <header id="top">
 <nav class="wrap" aria-label="Main navigation">
-<a href="#top">Natasha Khan</a>
+<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">NK</span>Natasha Khan</a>
 <ul>
-<li><a href="#research">Research</a></li>
-<li><a href="#publications">Publications</a></li>
 <li><a href="#experience">Experience</a></li>
-<li><a href="#activities">Activities</a></li>
+<li><a href="#work">Selected work</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 </nav>
 </header>
-<main class="wrap">
-<!-- Replace the sample text with your details. Add your headshot and CV beside this file, then enable the links and image below. -->
-<section class="hero" aria-labelledby="name">
+<main>
+<div class="hero-band"><section class="hero wrap" aria-labelledby="name">
 <div>
-<p class="role">Your Role · Your Institution</p>
+<p class="role">Software Engineer at EQS Group · Munich, Germany</p>
 <h1 id="name">Natasha Khan</h1>
-<p class="lead">[Summarize your research in one sentence.]</p>
-<p class="bio">[Introduce the problems you study, your approach, and your current affiliation. Mention a lab or collaboration if relevant.]</p>
+<p class="lead">I build backend services for investor relations and compliance platforms.</p>
+<p class="bio">At EQS Group, I develop features and improve the reliability of production systems used by enterprise customers. Previously, I worked on software for controlling accelerator devices at CERN. I’m interested in cloud platforms, customer engineering, and enterprise solution architecture.</p>
 <div class="links">
-<a href="#publications">Selected publications</a>
-<!-- <a href="cv.pdf">Download CV (PDF)</a> -->
+<a class="button" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+<a class="button secondary" href="https://www.linkedin.com/in/natasha-khan-24b62630/">LinkedIn <span aria-hidden="true">↗</span></a>
 </div>
 </div>
-<figure class="portrait" aria-hidden="true">NK</figure>
-<!-- Replace the figure above with <figure class="portrait"><img src="portrait.jpg" alt="Portrait of Natasha Khan"></figure>. -->
-</section>
-<section id="research">
-<h2>Research interests</h2>
-<div class="grid">
-<article class="card"><h3>[Research area 1]</h3><p>[Describe the main question you investigate.]</p></article>
-<article class="card"><h3>[Research area 2]</h3><p>[Describe a method or application you focus on.]</p></article>
-<article class="card"><h3>[Research area 3]</h3><p>[Describe a related theme or ongoing project.]</p></article>
-</div>
-</section>
-<section id="publications">
-<h2>Selected publications</h2>
-<ul class="rows">
-<li>
-<p class="meta">[Venue · Year]</p>
-<div><h3>[Paper title]</h3><p>[Author names]</p><p>[One sentence on the contribution.]</p>
-<!-- <p><a href="https://doi.org/REPLACE-ME">Read the paper</a></p> -->
-</div>
-</li>
-</ul>
-</section>
+<img class="hero-photo" src="profile_photo.png" alt="Portrait of Natasha Khan">
+</section></div>
+<div class="wrap">
 <section id="experience">
-<h2>Education and appointments</h2>
-<ul class="rows">
-<li><p class="meta">[Start year]–Present</p><div><h3>[Current role]</h3><p>[Institution]</p></div></li>
-<li><p class="meta">[Start year]–[End year]</p><div><h3>[Degree or previous appointment]</h3><p>[Institution]</p></div></li>
+<h2>Experience</h2>
+<ul class="rows timeline">
+<li><p class="meta">Oct 2020–Present</p><div><h3>Software Engineer · EQS Group</h3><p>Design and build backend features for enterprise investor relations and compliance platforms using TypeScript, JavaScript, NestJS, and Perl. Work with product managers and frontend engineers on customer-facing releases, contribute to API and system design, and investigate customer-reported production issues.</p></div></li>
+<li><p class="meta">Jun–Aug 2020</p><div><h3>Software Engineer · OB//CC Open Blockchain Company</h3><p>Built a testing framework for smart contracts and contributed to blockchain applications.</p></div></li>
+<li><p class="meta">Jan–Mar 2020</p><div><h3>Software Engineer · Digital Product School, UnternehmerTUM</h3><p>Developed a deepfake detection prototype and presented it to stakeholders.</p></div></li>
+<li><p class="meta">Sep 2017–Aug 2019</p><div><h3>Software Engineer and Fellow · CERN</h3><p>Developed and supported distributed software for accelerator devices.</p></div></li>
+<li><p class="meta">Jun 2014–Aug 2015</p><div><h3>Software Engineer · Techlogix</h3><p>Developed enterprise web services and built an Azure-based university admissions system with integrations for PeopleSoft Campus Solutions.</p></div></li>
 </ul>
 </section>
-<section id="activities">
-<h2>Activities</h2>
-<ul class="rows">
-<li><p class="meta">[Year]</p><div><h3>[Talk, teaching, or academic service]</h3><p>[Event, course, or organization]</p></div></li>
+<section id="work">
+<h2>Selected work</h2>
+<div class="grid">
+<article class="card">
+<p class="meta">EQS Group</p>
+<h3>Investor relations and compliance</h3>
+<p>Build backend features with Perl, TypeScript, JavaScript, and NestJS, and work with product and frontend teams to deliver and support them.</p>
+</article>
+<article class="card">
+<p class="meta">CERN</p>
+<h3>Accelerator control software</h3>
+<p>Developed software for CERN’s Front-End Software Architecture and helped test, deploy, and maintain tools used in accelerator control.</p>
+</article>
+<article class="card">
+<p class="meta">Digital Product School</p>
+<h3>Deepfake detection prototype</h3>
+<p>Worked with engineers, designers, and product managers to develop and deploy a prototype on Google Cloud Platform.</p>
+</article>
+</div>
+</section>
+<section id="education">
+<h2>Education</h2>
+<ul class="rows grid education">
+<li class="card"><div><h3>MSc in Computer Science</h3><p>Lahore University of Management Sciences</p></div></li>
+<li class="card"><div><h3>BSc in Computer Science</h3><p>University of Engineering and Technology, Lahore</p></div></li>
 </ul>
+</section>
+<section id="skills">
+<h2>Technical skills</h2>
+<div class="grid">
+<article class="card"><h3>Languages</h3><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Perl</li><li>Java</li><li>Python</li><li>C</li></ul></article>
+<article class="card"><h3>Backend and frameworks</h3><ul class="tags"><li>NestJS</li><li>Node.js</li><li>Spring</li><li>Django</li><li>APIs</li><li>microservices</li></ul></article>
+<article class="card"><h3>Cloud and delivery</h3><ul class="tags"><li>Google Cloud Platform</li><li>CI/CD</li><li>Git</li><li>Docker basics</li><li>production support</li></ul></article>
+</div>
 </section>
 <section id="contact">
-<h2>Contact</h2>
-<p>[Department · Institution · City]</p>
-<p><a href="https://www.linkedin.com/in/natasha-khan-24b62630/">LinkedIn</a></p>
-<!-- <p><a href="mailto:you@example.com">Email</a> · <a href="https://orcid.org/REPLACE-ME">ORCID</a></p> -->
+<div><h2>Contact</h2>
+<p>Munich, Germany</p></div>
+<a class="button" href="https://www.linkedin.com/in/natasha-khan-24b62630/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
 </section>
+</div>
 </main>
-<footer class="wrap">Natasha Khan <span aria-hidden="true">·</span> <a href="#top">Back to top</a></footer>
+<footer class="wrap"><span>Natasha Khan</span> <a href="#top">Back to top</a></footer>
 </body>
 </html>
